@@ -18,6 +18,10 @@ Português (Portugal e Brasil) · English · Español
 
 **[⤓ Transferir a última versão](https://github.com/rplinfo/optimization-tools-pro/releases/latest)**
 
+<br>
+
+<img src="assets/painel.png" alt="Painel do Optimization Tools Pro: nota de saúde 0–100 e o que merece atenção" width="820">
+
 </div>
 
 ---
@@ -42,6 +46,14 @@ poder ser revertido.
 | **Internet e DNS** | Diagnóstico de rede, velocidade, comparação de DNS e troca reversível. |
 | **Reparar** | Hora, DISM, SFC, chkdsk, WMI, cache de ícones, pilha de rede, Windows Update. |
 | **Restauro e Desfazer** | Pontos de restauro e Central Desfazer: cada alteração pode ser revertida. |
+
+### Ecrãs
+
+<p align="center">
+  <img src="assets/limpeza.png" alt="Limpeza: cada item com explicação, tamanho e selo de recomendação" width="820">
+  <br><br>
+  <img src="assets/windows-11.png" alt="Requisitos do Windows 11 verificados item a item" width="820">
+</p>
 
 ### Transferir e abrir
 
